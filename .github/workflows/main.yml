@@ -33,7 +33,7 @@ jobs:
       # 5. 推送到个人仓库
       - name: Push to ACR
         run: |
-          docker push ${{ secrets.ACR_REGISTRY }}/foxwoo/proxy-core:latest
+          docker push ${{ secrets.ACR_REGISTRY }}/foxwoo/ladder-core:latest
 
       # 6. （可选）多架构，如果你想 arm64+amd64 一起支持，打开下面两行
       # - name: Set up QEMU
